@@ -1,0 +1,8 @@
+import random
+number = random.randit(1, 100)
+attemps = 0
+while True:
+    print("Угадай загаданное компьютером число")
+    attemps = int(input("Введите загаданное число: "))
+    attemps += 1
+    if attemps 
