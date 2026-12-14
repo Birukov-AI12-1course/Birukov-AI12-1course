@@ -80,3 +80,5 @@ number_button = tk.Button(window, text= 'рандомайзер',
 number_button.pack(pady=10)
 
 window.mainloop()
+
+
